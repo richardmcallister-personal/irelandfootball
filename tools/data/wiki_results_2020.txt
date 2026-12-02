@@ -1378,7 +1378,7 @@ This article provides details of international football games played by the [[Re
 |goals1 = 
 |goals2 = 
 |stadium =  
-|location = Croatia
+|location = [[Split]], Croatia
 |attendance = 
 |referee = 
 |result = 
