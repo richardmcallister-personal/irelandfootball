@@ -21,54 +21,54 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 |win_AND=0|draw_AND=0|loss_AND=10|gf_AND=5|ga_AND=36
 
 |result1=WC |result2=WCPO
-|col_WC=green1  |text_WC=Qualification to {{nobreak|[[2002 FIFA World Cup]]}}
+|col_WC=green1  |text_WC=Qualification for {{nobreak|[[2002 FIFA World Cup]]}}
 |col_WCPO=blue1 |text_WCPO=Advance to {{nobreak|[[2002 FIFA World Cup qualification (UEFA–AFC play-off)|inter-confederation play-offs]]}}
 
 |show_matches=y
+|generate_links=yes
 |short_style=flag
 
-|match_POR_IRL=[[#Portugal v Republic of Ireland|1–1]]
-|match_POR_NED=[[#Portugal v Netherlands|2–2]]
-|match_POR_EST=[[#Portugal v Estonia|5–0]]
-|match_POR_CYP=[[#Portugal v Cyprus|6–0]]
-|match_POR_AND=[[#Portugal v Andorra|3–0]]
+|match_POR_IRL=1–1
+|match_POR_NED=2–2
+|match_POR_EST=5–0
+|match_POR_CYP=6–0
+|match_POR_AND=3–0
 
-|match_IRL_POR=[[#Republic of Ireland v Portugal|1–1]]
-|match_IRL_NED=[[#Republic of Ireland v Netherlands|1–0]]
-|match_IRL_EST=[[#Republic of Ireland v Estonia|2–0]]
-|match_IRL_CYP=[[#Republic of Ireland v Cyprus|4–0]]
-|match_IRL_AND=[[#Republic of Ireland v Andorra|3–1]]
+|match_IRL_POR=1–1
+|match_IRL_NED=1–0
+|match_IRL_EST=2–0
+|match_IRL_CYP=4–0
+|match_IRL_AND=3–1
 
-|match_NED_POR=[[#Netherlands v Portugal|0–2]]
-|match_NED_IRL=[[#Netherlands v Republic of Ireland|2–2]]
-|match_NED_EST=[[#Netherlands v Estonia|5–0]]
-|match_NED_CYP=[[#Netherlands v Cyprus|4–0]]
-|match_NED_AND=[[#Netherlands v Andorra|4–0]]
+|match_NED_POR=0–2
+|match_NED_IRL=2–2
+|match_NED_EST=5–0
+|match_NED_CYP=4–0
+|match_NED_AND=4–0
 
-|match_EST_POR=[[#Estonia v Portugal|1–3]]
-|match_EST_IRL=[[#Estonia v Republic of Ireland|0–2]]
-|match_EST_NED=[[#Estonia v Netherlands|2–4]]
-|match_EST_CYP=[[#Estonia v Cyprus|2–2]]
-|match_EST_AND=[[#Estonia v Andorra|1–0]]
+|match_EST_POR=1–3
+|match_EST_IRL=0–2
+|match_EST_NED=2–4
+|match_EST_CYP=2–2
+|match_EST_AND=1–0
 
-|match_CYP_POR=[[#Cyprus v Portugal|1–3]]
-|match_CYP_IRL=[[#Cyprus v Republic of Ireland|0–4]]
-|match_CYP_NED=[[#Cyprus v Netherlands|0–4]]
-|match_CYP_EST=[[#Cyprus v Estonia|2–2]]
-|match_CYP_AND=[[#Cyprus v Andorra|5–0]]
+|match_CYP_POR=1–3
+|match_CYP_IRL=0–4
+|match_CYP_NED=0–4
+|match_CYP_EST=2–2
+|match_CYP_AND=5–0
 
-|match_AND_POR=[[#Andorra v Portugal|1–7]]
-|match_AND_IRL=[[#Andorra v Republic of Ireland|0–3]]
-|match_AND_NED=[[#Andorra v Netherlands|0–5]]
-|match_AND_EST=[[#Andorra v Estonia|1–2]]
-|match_AND_CYP=[[#Andorra v Cyprus|2–3]]
+|match_AND_POR=1–7
+|match_AND_IRL=0–3
+|match_AND_NED=0–5
+|match_AND_EST=1–2
+|match_AND_CYP=2–3
 
 |update=complete|source=<ref name="soccer365 UEFA 2002">{{cite web |title=FIFA World Cup qualification (UEFA) 2002, football - table and standings |url=https://soccer365.me/competitions/739/2002/ |website=soccer365.me |access-date=19 April 2024 |archive-date=15 December 2024 |archive-url=https://web.archive.org/web/20241215135351/https://soccer365.me/competitions/739/2002/ |url-status=dead }}</ref>
 }}</onlyinclude>
 
 ==Matches==
 {{Football box
-|id = Estonia v Andorra
 | date         = {{Start date|2000|8|16|df=y}}
 | time         = 18:00 [[UTC+03:00|UTC+3]]
 | team1        = {{fb-rt|EST}}
@@ -83,7 +83,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Andorra v Cyprus
 | date         = {{Start date|2000|9|2|df=y}}
 | time         = 17:30 [[UTC+02:00|UTC+2]]
 | team1        = {{fb-rt|AND}}
@@ -98,7 +97,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Netherlands v Republic of Ireland
 | date         = {{Start date|2000|9|2|df=y}}
 | time         = 20:30 [[UTC+02:00|UTC+2]]
 | team1        = {{fb-rt|NED}}
@@ -113,7 +111,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Estonia v Portugal
 | date         = {{Start date|2000|9|3|df=y}}
 | time         = 17:00 [[UTC+03:00|UTC+3]]
 | team1        = {{fb-rt|EST}}
@@ -128,7 +125,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Andorra v Estonia
 | date         = {{Start date|2000|10|7|df=y}}
 | time         = 16:00 [[UTC+02:00|UTC+2]]
 | team1        = {{fb-rt|AND}}
@@ -143,7 +139,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Cyprus v Netherlands
 | date         = {{Start date|2000|10|7|df=y}}
 | time         = 20:30 [[UTC+03:00|UTC+3]]
 | team1        = {{fb-rt|CYP|1960}}
@@ -158,7 +153,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Portugal v Republic of Ireland
 | date         = {{Start date|2000|10|7|df=y}}
 | time         = 21:00 [[UTC+01:00|UTC+1]]
 | team1        = {{fb-rt|POR}}
@@ -173,7 +167,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Republic of Ireland v Estonia
 | date         = {{Start date|2000|10|11|df=y}}
 | time         = 19:30 [[UTC+01:00|UTC+1]]
 | team1        = {{fb-rt|IRL}}
@@ -188,7 +181,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Netherlands v Portugal
 | date         = {{Start date|2000|10|11|df=y}}
 | time         = 20:30 [[UTC+02:00|UTC+2]]
 | team1        = {{fb-rt|NED}}
@@ -203,7 +195,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Cyprus v Andorra
 | date         = {{Start date|2000|11|15|df=y}}
 | time         = 19:00 [[UTC+02:00|UTC+2]]
 | team1        = {{fb-rt|CYP|1960}}
@@ -218,7 +209,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Portugal v Andorra
 | date         = {{Start date|2001|2|28|df=y}}
 | time         = 21:00 [[UTC+01:00|UTC]]
 | team1        = {{fb-rt|POR}}
@@ -233,7 +223,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Cyprus v Republic of Ireland
 | date         = {{Start date|2001|3|24|df=y}}
 | time         = 20:00 [[UTC+02:00|UTC+2]]
 | team1        = {{fb-rt|CYP|1960}}
@@ -248,7 +237,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Andorra v Netherlands
 | date         = {{Start date|2001|3|24|df=y}}
 | time         = 20:30 [[UTC+01:00|UTC+1]]
 | team1        = {{fb-rt|AND}}
@@ -263,7 +251,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Andorra v Republic of Ireland
 | date         = {{Start date|2001|3|28|df=y}}
 | time         = 18:30 [[UTC+01:00|UTC+2]]
 | team1        = {{fb-rt|AND}}
@@ -278,7 +265,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Cyprus v Estonia
 | date         = {{Start date|2001|3|28|df=y}}
 | time         = 19:00 [[UTC+03:00|UTC+3]]
 | team1        = {{fb-rt|CYP|1960}}
@@ -293,7 +279,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Portugal v Netherlands
 | date         = {{Start date|2001|3|28|df=y}}
 | time         = 21:00 [[UTC+01:00|UTC+1]]
 | team1        = {{fb-rt|POR}}
@@ -308,7 +293,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Republic of Ireland v Andorra
 | date         = {{Start date|2001|4|25|df=y}}
 | time         = 19:00 [[UTC+01:00|UTC+1]]
 | team1        = {{fb-rt|IRL}}
@@ -323,7 +307,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Netherlands v Cyprus
 | date         = {{Start date|2001|4|25|df=y}}
 | time         = 20:30 [[UTC+02:00|UTC+2]]
 | team1        = {{fb-rt|NED}}
@@ -338,7 +321,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Republic of Ireland v Portugal
 | date         = {{Start date|2001|6|2|df=y}}
 | time         = 15:00 [[UTC+01:00|UTC+1]]
 | team1        = {{fb-rt|IRL}}
@@ -353,7 +335,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Estonia v Netherlands
 | date         = {{Start date|2001|6|2|df=y}}
 | time         = 15:00 [[UTC+03:00|UTC+3]]
 | team1        = {{fb-rt|EST}}
@@ -368,7 +349,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Estonia v Republic of Ireland
 | date         = {{Start date|2001|6|6|df=y}}
 | time         = 18:00 [[UTC+03:00|UTC+3]]
 | team1        = {{fb-rt|EST}}
@@ -383,7 +363,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Portugal v Cyprus
 | date         = {{Start date|2001|6|6|df=y}}
 | time         = 21:00 [[UTC+01:00|UTC+1]]
 | team1        = {{fb-rt|POR}}
@@ -398,7 +377,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Estonia v Cyprus
 | date         = {{Start date|2001|8|15|df=y}}
 | time         = 21:00 [[UTC+03:00|UTC+3]]
 | team1        = {{fb-rt|EST}}
@@ -413,7 +391,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Republic of Ireland v Netherlands
 | date         = {{Start date|2001|9|1|df=y}}
 | time         = 15:00 [[UTC+01:00|UTC+1]]
 | team1        = {{fb-rt|IRL}}
@@ -428,7 +405,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Andorra v Portugal
 | date         = {{Start date|2001|9|1|df=y}}
 | time         = 22:00 [[UTC+02:00|UTC+2]]
 | team1        = {{fb-rt|AND}}
@@ -443,7 +419,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Netherlands v Estonia
 | date         = {{Start date|2001|9|5|df=y}}
 | time         = 20:30 [[UTC+02:00|UTC+2]]
 | team1        = {{fb-rt|NED}}
@@ -458,7 +433,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Cyprus v Portugal
 | date         = {{Start date|2001|9|5|df=y}}
 | time         = 20:30 [[UTC+03:00|UTC+3]]
 | team1        = {{fb-rt|CYP|1960}}
@@ -473,7 +447,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 ----
 {{Football box
-|id = Portugal v Estonia
 | date         = {{Start date|2001|10|6|df=y}}
 | time         = 18:00 [[UTC+01:00|UTC+1]]
 | team1        = {{fb-rt|POR}}
@@ -488,7 +461,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Republic of Ireland v Cyprus
 | date         = {{Start date|2001|10|6|df=y}}
 | time         = 18:00 [[UTC+01:00|UTC+1]]
 | team1        = {{fb-rt|IRL}}
@@ -503,7 +475,6 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 }}
 
 {{Football box
-|id = Netherlands v Andorra
 | date         = {{Start date|2001|10|6|df=y}}
 | time         = 20:30 [[UTC+02:00|UTC+2]]
 | team1        = {{fb-rt|NED}}

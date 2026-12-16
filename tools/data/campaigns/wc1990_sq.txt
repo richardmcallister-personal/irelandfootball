@@ -137,7 +137,7 @@ Head coach: [[Carlos Bilardo]]
 {{nat fs player|no=15|pos=DF|name=[[Pedro Monzón]]|age={{Birth date and age2|df=yes|1990|6|8|1962|2|23}}|caps=10|club=[[Club Atlético Independiente|Independiente]]|clubnat=Argentina}}
 {{nat fs player|no=16|pos=DF|name=[[Julio Olarticoechea]]|age={{Birth date and age2|df=yes|1990|6|8|1958|10|18}}|caps=19|club=[[Racing Club de Avellaneda|Racing Club]]|clubnat=Argentina}}
 {{nat fs player|no=17|pos=DF|name=[[Roberto Sensini]]|age={{Birth date and age2|df=yes|1990|6|8|1966|10|12}}|caps=16|club=[[Udinese Calcio|Udinese]]|clubnat=ITA|natvar=1946}}
-{{nat fs player|no=18|pos=DF|name=[[José Serrizuela]]|age={{Birth date and age2|df=yes|1990|6|8|1962|6|16}}|caps=1|club=[[Club Atlético River Plate|River Plate]]|clubnat=Argentina}}
+{{nat fs player|no=18|pos=DF|name=[[José Serrizuela]]|age={{Birth date and age2|df=yes|1990|6|8|1962|6|10}}|caps=1|club=[[Club Atlético River Plate|River Plate]]|clubnat=Argentina}}
 {{nat fs player|no=19|pos=DF|name=[[Oscar Ruggeri]]|age={{Birth date and age2|df=yes|1990|6|8|1962|1|26}}|caps=50|club=[[Real Madrid CF|Real Madrid]]|clubnat=Spain}}
 {{nat fs player|no=20|pos=DF|name=[[Juan Simón]]|age={{Birth date and age2|df=yes|1990|6|8|1960|3|2}}|caps=3|club=[[Boca Juniors]]|clubnat=Argentina}}
 {{nat fs player|no=21|pos=MF|name=[[Pedro Troglio]]|age={{Birth date and age2|df=yes|1990|6|8|1965|7|28}}|caps=12|club=[[S.S. Lazio|Lazio]]|clubnat=ITA|natvar=1946}}
@@ -471,7 +471,7 @@ Head coach: [[Guy Thys]]
 {{nat fs player|no=11|pos=MF|name=[[Jan Ceulemans]]|age={{Birth date and age2|df=yes|1990|6|8|1957|2|28}}|caps=88|club=[[Club Brugge KV|Club Brugge]]|clubnat=Belgium}}
 {{nat fs player|no=12|pos=GK|name=[[Gilbert Bodart]]|age={{Birth date and age2|df=yes|1990|6|8|1962|9|2}}|caps=5|club=[[Standard Liège]]|clubnat=Belgium}}
 {{nat fs player|no=13|pos=DF|name=[[Georges Grün]]|age={{Birth date and age2|df=yes|1990|6|8|1962|1|25}}|caps=47|club=[[RSC Anderlecht|Anderlecht]]|clubnat=Belgium}}
-{{nat fs player|no=14|pos=FW|name=[[Nico Claesen]]|age={{Birth date and age2|df=yes|1990|6|8|1962|10|7}}|caps=35|club=[[Royal Antwerp F.C.|Royal Antwerp]]|clubnat=Belgium}}
+{{nat fs player|no=14|pos=FW|name=[[Nico Claesen]]|age={{Birth date and age2|df=yes|1990|6|8|1962|10|1}}|caps=35|club=[[Royal Antwerp F.C.|Royal Antwerp]]|clubnat=Belgium}}
 {{nat fs player|no=15|pos=DF|name=[[Jean-François De Sart]]|age={{Birth date and age2|df=yes|1990|6|8|1961|12|18}}|caps=3|club=[[R.F.C. de Liège|FC Liège]]|clubnat=Belgium}}
 {{nat fs player|no=16|pos=DF|name=[[Michel De Wolf]]|age={{Birth date and age2|df=yes|1990|6|8|1958|1|19}}|caps=27|club=[[K.V. Kortrijk|Kortrijk]]|clubnat=Belgium}}
 {{nat fs player|no=17|pos=DF|name=[[Pascal Plovie]]|age={{Birth date and age2|df=yes|1990|6|8|1965|5|7}}|caps=2|club=[[Club Brugge KV|Club Brugge]]|clubnat=Belgium}}

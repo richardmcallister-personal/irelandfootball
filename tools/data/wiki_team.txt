@@ -478,6 +478,140 @@ The following is a list of match results in the last 12 months, as well as any f
 |referee = 
 |result = 
 }}
+{{Football box collapsible|format=1
+|round      = [[Exhibition match|Friendly]]
+|date       = June 2027
+|time       = 
+|team1      = {{fb-rt|IRL}}
+|score      = –
+|team2      = TBD
+|report     = 
+|goals1     = 
+|goals2     =
+|location   = 
+|stadium    = 
+|attendance =
+|referee    =
+|result     = 
+}}
+{{Football box collapsible|format=1
+|round      = [[Exhibition match|Friendly]]
+|date       = June 2027
+|time       = 
+|team1      = {{fb-rt|IRL}}
+|score      = –
+|team2      = TBD
+|report     = 
+|goals1     = 
+|goals2     =
+|location   = 
+|stadium    = 
+|attendance =
+|referee    =
+|result     = 
+}}
+{{football box collapsible
+|format = 1
+|date = 23 September 2027
+|time = {{UTZ|20:00|+4}}
+|round = [[UEFA Euro 2028 qualifying Group B|Euro 2028 qualifying]]
+|team1 = {{fb-rt|ARM}}
+|score =
+|report =
+|team2 = {{fb|IRL}}
+|goals1 =
+|goals2 =
+|stadium =
+|location = Armenia
+|attendance =
+|referee =
+|result =
+}}
+{{football box collapsible
+|format = 1
+|date = 26 September 2027
+|time = {{UTZ|20:45|+1}}
+|round = [[UEFA Euro 2028 qualifying Group B|Euro 2028 qualifying]]
+|team1 = {{fb-rt|IRL}}
+|score =
+|report =
+|team2 = {{fb|MKD}}
+|goals1 =
+|goals2 =
+|stadium = [[Aviva Stadium]]
+|location = [[Dublin]], Ireland
+|attendance =
+|referee =
+|result =
+}}
+{{football box collapsible
+|format = 1
+|date = 30 September 2027
+|time = {{UTZ|20:45|+1}}
+|round = [[UEFA Euro 2028 qualifying Group B|Euro 2028 qualifying]]
+|team1 = {{fb-rt|IRL}}
+|score =
+|report =
+|team2 = {{fb|FRA}}/{{fb|ESP}}
+|goals1 =
+|goals2 =
+|stadium = [[Aviva Stadium]]
+|location = [[Dublin]], Ireland
+|attendance =
+|referee =
+|result =
+}}
+{{football box collapsible
+|format = 1
+|date = 3 October 2027
+|time = {{UTZ|20:45|+2}}
+|round = [[UEFA Euro 2028 qualifying Group B|Euro 2028 qualifying]]
+|team1 = {{fb-rt|MKD}}
+|score =
+|report =
+|team2 = {{fb|IRL}}
+|goals1 =
+|goals2 =
+|stadium =
+|location = North Macedonia
+|attendance =
+|referee =
+|result =
+}}
+{{football box collapsible
+|format = 1
+|date = 12 November 2027
+|time = {{UTZ|20:45|+1}}
+|round = [[UEFA Euro 2028 qualifying Group B|Euro 2028 qualifying]]
+|team1 = {{fb-rt|FRA}}/{{fb-rt|ESP}}
+|score =
+|report =
+|team2 = {{fb|IRL}}
+|goals1 =
+|goals2 =
+|stadium =
+|location = France/Spain
+|attendance =
+|referee =
+|result =
+}}
+{{football box collapsible
+|format = 1
+|date = 15 November 2027
+|time = {{UTZ|19:45|+0}}
+|round = [[UEFA Euro 2028 qualifying Group B|Euro 2028 qualifying]]
+|team1 = {{fb-rt|IRL}}
+|score =
+|report =
+|team2 = {{fb|ARM}}
+|goals1 =
+|goals2 =
+|stadium = [[Aviva Stadium]]
+|location = [[Dublin]], Ireland
+|attendance =
+|referee =
+|result =
+}}
 
 ==Coaching staff==
 

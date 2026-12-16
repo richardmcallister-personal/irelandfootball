@@ -1003,7 +1003,7 @@ This article provides details of international football games played by the [[Re
 |stadium = [[Stade de Luxembourg]]
 |location = [[Luxembourg City]], Luxembourg
 |attendance = 6,312 
-|referee = [[Stefan Ebner]] ([[Austrian Football Association|Austria]])
+|referee = [[Stefan Ebner (referee)|Stefan Ebner]] ([[Austrian Football Association|Austria]])
 |result = D
 }}
 {{football box collapsible|format=1
@@ -1378,7 +1378,7 @@ This article provides details of international football games played by the [[Re
 |goals1 = 
 |goals2 = 
 |stadium =  
-|location = [[Split]], Croatia
+|location = [[Split, Croatia|Split]], Croatia
 |attendance = 
 |referee = 
 |result = 

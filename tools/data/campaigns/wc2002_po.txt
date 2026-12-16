@@ -56,67 +56,10 @@ Ireland beat Iran 2–0 in the first leg held in Dublin, while in the second leg
 !colspan=2 style="width:1*"|Iran
 |-
 | colspan="2" align="center"|
-{| class="wikitable" style="text-align: center;"
-|-
-! style="width:175px;"|Team
-!width="20"|{{Tooltip| Pld | Played}}
-!width="20"|{{Tooltip| W | Won}}
-!width="20"|{{Tooltip| D | Drawn}}
-!width="20"|{{Tooltip| L | Lost}}
-!width="20"|{{Tooltip| GF | Goals for}}
-!width="20"|{{Tooltip| GA | Goals against}}
-!width="20"|{{Tooltip| GD | Goal difference}}
-!width="20"|{{Tooltip| Pts | Points}}
-|- style="background:#ccffcc;"
-|style="text-align:left;"|{{fb|POR}}
-|10||7||3||0||33||7||26||'''24'''
-|- style="background:#ffebad;"
-|style="text-align:left;"|{{fb|IRL}}
-|10||7||3||0||23||5||18||'''24'''
-|-
-|style="text-align:left;"|{{fb|NED}}
-|10||6||2||2||30||9||21||'''20'''
-|-
-|style="text-align:left;"|{{fb|EST}}
-|10||2||2||6||10||26||-16||'''8'''
-|-
-|style="text-align:left;"|{{fb|CYP|1960}}
-|10||2||2||6||13||31||-18||'''8'''
-|-
-|style="text-align:left;"|{{fb|AND}}
-|10||0||0||10||5||36||-31||'''0'''
-|-
-|}
+{{:2002 FIFA World Cup qualification – UEFA Group 2|show_matches=n}}
 | style="background:#c1e0ff;"|Final standings
 | colspan="2" align="center"|
-{| class="wikitable" style="text-align: center;"
-|-
-! style="width:175px;"|Team
-!width="20"|{{Tooltip| Pld | Played}}
-!width="20"|{{Tooltip| W | Won}}
-!width="20"|{{Tooltip| D | Drawn}}
-!width="20"|{{Tooltip| L | Lost}}
-!width="20"|{{Tooltip| GF | Goals for}}
-!width="20"|{{Tooltip| GA | Goals against}}
-!width="20"|{{Tooltip| GD | Goal difference}}
-!width="20"|{{Tooltip| Pts | Points}}
-|- style="background:#ccffcc;"
-|align="left"|{{fb|KSA}}
-|8||5||2||1||17||8||9||'''17'''
-|- bgcolor="#ffebad"
-|align="left"|{{fb|IRN}}
-|8||4||3||1||10||7||3||'''15'''
-|-
-|align="left"|{{fb|BHR}}
-|8||2||4||2||8||9||−1||'''10'''
-|-
-|align="left"|{{fb|IRQ|1991}}
-|8||2||1||5||9||10||−1||'''7'''
-|-
-|align="left"|{{fb|THA}}
-|8||0||4||4||5||15||−10||'''4'''
-|-
-|}
+{{:2002 FIFA World Cup qualification – AFC second round|transcludesection=Group A|show_matches=n}}
 |-  style="vertical-align:top; background:#c1e0ff;"
 |
 |
@@ -310,8 +253,7 @@ Ireland beat Iran 2–0 in the first leg held in Dublin, while in the second leg
 | team2        = {{fb|IRL}}
 | goals1       = [[Yahya Golmohammadi|Golmohammadi]] {{goal|90}}
 | goals2       = 
-| stadium      = [[Azadi Stadium]]
-| location     = [[Tehran]]
+| stadium      = [[Azadi Stadium]], [[Tehran]]
 | attendance   = 100,000
 | referee      = [[William Mattus|William Mattus Vega]] ([[Costa Rican Football Federation|Costa Rica]])
 }}
