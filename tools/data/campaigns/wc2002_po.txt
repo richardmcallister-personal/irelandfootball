@@ -1,4 +1,4 @@
-{{Use dmy dates|date=April 2022}}
+{{Use dmy dates|date=December 2026}}
 {{Infobox football match
 | title                   = 2002 FIFA World Cup qualification<br />([[UEFA]]–[[Asian Football Confederation|AFC]] play-off)
 | image                   =
@@ -31,7 +31,7 @@
 | attendance2             = 100,000
 | weather2                =
 }}
-The '''[[2002 FIFA World Cup]] [[UEFA]]–[[Asian Football Confederation|AFC]] qualification play-off''' was a [[Two-legged tie|two-legged]] home-and-away tie between a group runner-up of the [[2002 FIFA World Cup qualification (UEFA)|European qualifying tournament]], the [[Republic of Ireland national football team|Republic of Ireland]], and the winners of the [[2002 FIFA World Cup qualification (AFC)#Play-off|AFC play-off]], [[Iran national football team|Iran]]. The games were played on 10 November and 15 November 2001 in [[Dublin]] and [[Tehran]], respectively.<ref>{{cite web |url=https://www.fifa.com/worldcup/archive/koreajapan2002/matches/preliminaries/index.html |archive-url=https://web.archive.org/web/20150406212406/http://www.fifa.com/worldcup/archive/koreajapan2002/matches/preliminaries/index.html |url-status=dead |archive-date=April 6, 2015 |title=2002 FIFA World Cup Korea/Japan - Qualifiers |website=FIFA.com |publisher=Fédération Internationale de Football Association |access-date=10 October 2017}}</ref>
+The '''[[2002 FIFA World Cup]] [[UEFA]]–[[Asian Football Confederation|AFC]] qualification play-off''' was a [[Two-legged tie|two-legged]] home-and-away tie between a group runner-up of the [[2002 FIFA World Cup qualification (UEFA)|European qualifying tournament]], the [[Republic of Ireland national football team|Republic of Ireland]], and the winners of the [[2002 FIFA World Cup qualification – AFC third round#Iran v United Arab Emirates|AFC play-off]], [[Iran national football team|Iran]]. The games were played on 10 and 15 November 2001 in [[Dublin]] and [[Tehran]], respectively.<ref>{{cite web |url=https://www.fifa.com/worldcup/archive/koreajapan2002/matches/preliminaries/index.html |archive-url=https://web.archive.org/web/20150406212406/http://www.fifa.com/worldcup/archive/koreajapan2002/matches/preliminaries/index.html |url-status=dead |archive-date=6 April 2015 |title=2002 FIFA World Cup Korea/Japan - Qualifiers |website=FIFA.com |publisher=Fédération Internationale de Football Association |access-date=10 October 2017}}</ref>
 
 Ireland beat Iran 2–0 in the first leg held in Dublin, while in the second leg, Iran defeated Ireland 1–0 in Tehran. The Irish side won the series 2–1 on [[goal difference|aggregate]], therefore qualifying to the World Cup.
 
@@ -84,22 +84,22 @@ Ireland beat Iran 2–0 in the first leg held in Dublin, while in the second leg
 ==Match details==
 
 ===First leg===
-{{football box
+<onlyinclude>{{football box
 | date         = 10 November 2001
 | event        = 
-| round        = First leg
-| time         = 20:10 [[UTC±0]]
+
+| time         = 18:00 [[UTC±0]]
 | team1        = {{fb-rt|IRL}}
 | score        = 2–0
 | aet          = 
 | report       = [https://web.archive.org/web/20120720121752/http://www.fifa.com/worldcup/archive/edition%3D4395/preliminaries/preliminary%3D8021/matches/match%3D24849/report.html (Report)]
 | team2        = {{fb|IRN}}
-| goals1       = [[Ian Harte|Harte]] {{goal|44}}<br />[[Robbie Keane]] {{goal|50}}
+| goals1       = [[Ian Harte|Harte]] {{goal|44|pen.}}<br />[[Robbie Keane]] {{goal|50}}
 | goals2       = 
 | stadium      = [[Lansdowne Road]], [[Dublin]]
 | attendance   = 36,538 
 | referee      = [[Antônio Pereira|Antonio Pereira da Silva]] ([[Brazilian Football Confederation|Brazil]])
-}}
+}}</onlyinclude>
 {{col-begin}}
 {{col-2}}
 {{Football kit
@@ -238,14 +238,13 @@ Ireland beat Iran 2–0 in the first leg held in Dublin, while in the second leg
 *90 minutes
 *3 (of 7) [[Substitute (association football)|substitutions]] permitted
 |}
-----
 
 ===Second leg===
-{{football box
+<onlyinclude>{{football box
 | date         = 15 November 2001
 | event        = 
-| round        = Second leg
-| time         = 21:10 [[UTC+3:30]]
+
+| time         = 17:30 [[UTC+3:30]]
 | team1        = {{fb-rt|IRN}}
 | score        = 1–0
 | aet          = 
@@ -256,7 +255,7 @@ Ireland beat Iran 2–0 in the first leg held in Dublin, while in the second leg
 | stadium      = [[Azadi Stadium]], [[Tehran]]
 | attendance   = 100,000
 | referee      = [[William Mattus|William Mattus Vega]] ([[Costa Rican Football Federation|Costa Rica]])
-}}
+}}</onlyinclude>
 {{col-begin}}
 {{col-2}}
 {{Football kit

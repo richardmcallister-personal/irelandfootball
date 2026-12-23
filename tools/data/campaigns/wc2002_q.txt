@@ -1,4 +1,5 @@
 {{Short description|Football tournament qualification stage}}
+{{Use dmy dates|date=December 2026}}
 The '''2002 FIFA World Cup qualification UEFA Group 2''' was a [[UEFA]] qualifying group for the [[2002 FIFA World Cup]]. The group comprised [[Andorra national football team|Andorra]], [[Cyprus national football team|Cyprus]], [[Estonia national football team|Estonia]], the [[Netherlands national football team|Netherlands]], [[Portugal national football team|Portugal]] and the [[Republic of Ireland national football team|Republic of Ireland]].
 
 The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The runners-up Republic of Ireland entered the [[2002 FIFA World Cup qualification (UEFA–AFC play-off)|UEFA–AFC play-off]] as the group's play-off berth was randomly drawn by [[FIFA]] for the intercontinental play-off against an [[Asian Football Confederation|AFC]] team not one from its own confederation. Portugal, Ireland, and the Netherlands were clearly the top sides in the group, each handing out six beatings to the three other minnows. Between the top three, four of the matches were drawn, but the Netherlands lost one match each to Portugal and Ireland and had to settle for third place. In the end, Portugal only topped the group ahead of Ireland by virtue of superior goal difference.
@@ -22,7 +23,7 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 
 |result1=WC |result2=WCPO
 |col_WC=green1  |text_WC=Qualification for {{nobreak|[[2002 FIFA World Cup]]}}
-|col_WCPO=blue1 |text_WCPO=Advance to {{nobreak|[[2002 FIFA World Cup qualification (UEFA–AFC play-off)|inter-confederation play-offs]]}}
+|col_WCPO=blue1 |text_WCPO=Advance to {{nobreak|[[2002 FIFA World Cup qualification (inter-confederation play-offs)|inter-confederation play-offs]]}}
 
 |show_matches=y
 |generate_links=yes
@@ -493,70 +494,70 @@ The group was won by Portugal, who qualified for the 2002 FIFA World Cup. The ru
 |goals=114 |matches=30
 
 |8 goals=
-*{{flagicon|POR}} [[Pauleta]]
+*{{fbicon|POR}} [[Pauleta]]
 
 |7 goals=
-*{{flagicon|POR}} [[Nuno Gomes]]
+*{{fbicon|POR}} [[Nuno Gomes]]
 
 |6 goals=
-*{{flagicon|CYP}} [[Michalis Konstantinou]]
-*{{flagicon|NED}} [[Ruud Van Nistelrooy]]
-*{{flagicon|POR}} [[Luís Figo]]
+*{{fbicon|CYP}} [[Michalis Konstantinou]]
+*{{fbicon|NED}} [[Ruud Van Nistelrooy]]
+*{{fbicon|POR}} [[Luís Figo]]
 
 |5 goals=
-*{{flagicon|NED}} [[Patrick Kluivert]]
+*{{fbicon|NED}} [[Patrick Kluivert]]
 
 |4 goals=
-*{{flagicon|IRL}} [[Roy Keane]]
-*{{flagicon|POR}} [[Sérgio Conceição]]
+*{{fbicon|POR}} [[Sérgio Conceição]]
+*{{fbicon|IRL}} [[Roy Keane]]
 
 |3 goals=
-*{{flagicon|CYP}} [[Ioannis Okkas]]
-*{{flagicon|EST}} [[Andres Oper]]
-*{{flagicon|IRL}} [[Ian Harte]]
-*{{flagicon|IRL}} [[Matt Holland]]
-*{{flagicon|NED}} [[Jimmy Floyd Hasselbaink]]
-*{{flagicon|NED}} [[Clarence Seedorf]]
-*{{flagicon|NED}} [[Mark Van Bommel]]
-*{{flagicon|NED}} [[Pierre Van Hooijdonk]]
-*{{flagicon|POR}} [[João Vieira Pinto]]
+*{{fbicon|CYP}} [[Ioannis Okkas]]
+*{{fbicon|EST}} [[Andres Oper]]
+*{{fbicon|NED}} [[Jimmy Floyd Hasselbaink]]
+*{{fbicon|NED}} [[Clarence Seedorf]]
+*{{fbicon|NED}} [[Mark Van Bommel]]
+*{{fbicon|NED}} [[Pierre Van Hooijdonk]]
+*{{fbicon|POR}} [[João Vieira Pinto]]
+*{{fbicon|IRL}} [[Ian Harte]]
+*{{fbicon|IRL}} [[Matt Holland]]
 
 |2 goals=
-*{{flagicon|AND}} [[Ildefons Lima]]
-*{{flagicon|CYP}} [[Marios Agathokleous]]
-*{{flagicon|EST}} [[Martin Reim]]
-*{{flagicon|EST}} [[Indrek Zelinski]]
-*{{flagicon|IRL}} [[Richard Dunne]]
-*{{flagicon|IRL}} [[Kevin Kilbane]]
-*{{flagicon|IRL}} [[Mark Kinsella]]
-*{{flagicon|IRL}} [[Jason McAteer]]
-*{{flagicon|NED}} [[Marc Overmars]]
-*{{flagicon|POR}} [[Pedro Barbosa]]
+*{{fbicon|AND}} [[Ildefons Lima]]
+*{{fbicon|CYP}} [[Marios Agathokleous]]
+*{{fbicon|EST}} [[Martin Reim]]
+*{{fbicon|EST}} [[Indrek Zelinski]]
+*{{fbicon|NED}} [[Marc Overmars]]
+*{{fbicon|POR}} [[Pedro Barbosa]]
+*{{fbicon|IRL}} [[Richard Dunne]]
+*{{fbicon|IRL}} [[Kevin Kilbane]]
+*{{fbicon|IRL}} [[Mark Kinsella]]
+*{{fbicon|IRL}} [[Jason McAteer]]
 
 |1 goal=
-*{{flagicon|AND}} [[Emiliano González Arqués]]
-*{{flagicon|AND}} [[Roberto Jonas]]
-*{{flagicon|AND}} [[Justo Ruiz]]
-*{{flagicon|CYP}} [[Marios Christodoulou]]
-*{{flagicon|CYP}} [[Milenko Špoljarić]]
-*{{flagicon|EST}} [[Marko Kristal]]
-*{{flagicon|EST}} [[Jevgeni Novikov]]
-*{{flagicon|EST}} [[Raio Piiroja]]
-*{{flagicon|IRL}} [[Gary Breen]]
-*{{flagicon|IRL}} [[David Connolly]]
-*{{flagicon|IRL}} [[Robbie Keane]]
-*{{flagicon|IRL}} [[Gary Kelly (footballer, born 1974)|Gary Kelly]]
-*{{flagicon|IRL}} [[Niall Quinn]]
-*{{flagicon|NED}} [[Phillip Cocu]]
-*{{flagicon|NED}} [[Jeffrey Talan]]
-*{{flagicon|NED}} [[Giovanni van Bronckhorst]]
-*{{flagicon|NED}} [[Boudewijn Zenden]]
-*{{flagicon|POR}} [[Rui Jorge]]
-*{{flagicon|POR}} [[Manuel Rui Costa]]
-*{{flagicon|POR}} [[Ricardo Sá Pinto]]
+*{{fbicon|AND}} [[Emiliano González Arqués]]
+*{{fbicon|AND}} [[Roberto Jonas]]
+*{{fbicon|AND}} [[Justo Ruiz]]
+*{{fbicon|CYP}} [[Marios Christodoulou]]
+*{{fbicon|CYP}} [[Milenko Špoljarić]]
+*{{fbicon|EST}} [[Marko Kristal]]
+*{{fbicon|EST}} [[Jevgeni Novikov]]
+*{{fbicon|EST}} [[Raio Piiroja]]
+*{{fbicon|NED}} [[Phillip Cocu]]
+*{{fbicon|NED}} [[Jeffrey Talan]]
+*{{fbicon|NED}} [[Giovanni van Bronckhorst]]
+*{{fbicon|NED}} [[Boudewijn Zenden]]
+*{{fbicon|POR}} [[Rui Jorge]]
+*{{fbicon|POR}} [[Manuel Rui Costa]]
+*{{fbicon|POR}} [[Ricardo Sá Pinto]]
+*{{fbicon|IRL}} [[Gary Breen]]
+*{{fbicon|IRL}} [[David Connolly]]
+*{{fbicon|IRL}} [[Robbie Keane]]
+*{{fbicon|IRL}} [[Gary Kelly (footballer, born 1974)|Gary Kelly]]
+*{{fbicon|IRL}} [[Niall Quinn]]
 
 |1 own goal=
-*{{flagicon|EST}} [[Raio Piiroja]] (against the Netherlands)
+*{{fbicon|EST}} [[Raio Piiroja]] (against the Netherlands)
 }}
 
 ==References==

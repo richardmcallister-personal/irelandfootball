@@ -324,6 +324,10 @@ Head coach: [[Kim Ho]]
 {{nat fs player|no=20|pos=DF|name=[[Hong Myung-bo]]|age={{Birth date and age2|1994|6|17|1969|2|12}}|caps=?|club=[[Pohang Steelers|POSCO Atoms]]|clubnat=South Korea|natvar=1984}}
 {{nat fs player|no=21|pos=GK|name=[[Park Chul-woo]]|age={{Birth date and age2|1994|6|17|1965|9|29}}|caps=?|club=[[FC Seoul|LG Cheetahs]]|clubnat=South Korea|natvar=1984}}
 {{nat fs player|no=22|pos=GK|name=[[Lee Woon-jae]]|age={{Birth date and age2|1994|6|17|1973|4|26}}|caps=?|club=[[Kyung Hee University]]|clubnat=South Korea|natvar=1984}}
+{{nat fs player|no=23|pos=FW|name=[[Chae Dong-hoon]]|age={{Birth date and age2|1994|6|17|1968|3|21}}|caps=?|club=[[Busan IPark|Daewoo Royals]]|clubnat=South Korea|natvar=1984}}
+{{nat fs player|no=24|pos=DF|name=[[Nam Sung-hwan]]|age={{Birth date and age2|df=yes|1994|6|17|1969|3|26}}|caps=?|club=[[Yokohama Flugels]]|clubnat=Japan|natvar=1947}}
+{{nat fs player|no=25|pos=MF|name=[[Lee Kwang-no]]|age={{Birth date and age2|df=yes|1994|6|17|1965|4|24}}|caps=?|club=[[Yokohama Marinos]]|clubnat=Japan|natvar=1947}}
+{{nat fs player|no=26|pos=DF|name=[[Park Seung-hoon]]|age={{Birth date and age2|df=yes|1994|6|17|1964|10|16}}|caps=?|club=[[Busan IPark|Daewoo Royals]]|clubnat=South Korea|natvar=1984}}
 {{nat fs end}}
 
 ===Spain===

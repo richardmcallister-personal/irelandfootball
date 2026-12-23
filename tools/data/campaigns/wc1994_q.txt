@@ -1,5 +1,5 @@
 {{Short description|International football competition}}
-{{Use dmy dates|date=June 2018}}
+{{Use dmy dates|date=December 2026}}
 {{further|topic=1994 FIFA World Cup qualification|1994 FIFA World Cup qualification (UEFA)}}
 The qualification matches for '''Group 3''' of the '''[[UEFA|European zone]] (UEFA)''' of the '''[[1994 FIFA World Cup]] [[FIFA World Cup qualification|qualification tournament]]''' took place between April 1992 and November 1993. The teams competed on a home-and-away basis with the winner and runner-up claiming 2 of the 12 spots in [[1994 FIFA World Cup|the final tournament]] allocated to the European zone. The group consisted of [[Albania national football team|Albania]], [[Denmark national football team|Denmark]], [[Latvia national football team|Latvia]], [[Lithuania national football team|Lithuania]], [[Northern Ireland national football team|Northern Ireland]], the [[Republic of Ireland national football team|Republic of Ireland]] and [[Spain national football team|Spain]].<ref>Only 37 of the entered teams actually competed in the qualification tournament: [[Germany national football team|Germany]] qualified for [[1994 FIFA World Cup|the World Cup]] automatically as defending champions and [[Liechtenstein national football team|Liechtenstein]] withdrew before the draw was made Additionally, [[Yugoslavia national football team|Yugoslavia]] was suspended by [[FIFA]] due to [[United Nations|UN]] sanctions stemming from [[Yugoslav Wars|the Yugoslav Wars]].</ref>
 
@@ -99,7 +99,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=10,000
 |referee=[[Serge Muhmenthaler]] ([[Swiss Football Association|Switzerland]])
 }}
-
+----
 {{football box
 |date=28 April 1992
 |team1={{fb-rt|NIR}}
@@ -174,7 +174,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=32,000
 |referee=[[Anders Frisk]] ([[Swedish Football Association|Sweden]])
 }}
-
+----
 {{football box
 |date=9 September 1992
 |team1={{fb-rt|NIR}}
@@ -197,7 +197,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=6,220
 |referee=[[Roger Philippi]] ([[Luxembourg Football Federation|Luxembourg]])
 }}
-
+----
 {{football box
 |date=23 September 1992
 |team1={{fb-rt|LTU|1988}}
@@ -219,7 +219,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=40,100
 |referee=[[Ryszard Wójcik]] ([[Polish Football Association|Poland]])
 }}
-
+----
 {{football box
 |date=14 October 1992
 |team1={{fb-rt|NIR}}
@@ -256,7 +256,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=3,500
 |referee=[[Gerhard Kapl]] ([[Austrian Football Association|Austria]])
 }}
-
+----
 {{football box
 |date=18 November 1992
 |team1={{fb-rt|NIR}}
@@ -268,7 +268,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=11,000
 |referee=[[Sándor Puhl]] ([[Hungarian Football Federation|Hungary]])
 }}
-
+----
 {{football box
 |date=18 November 1992
 |team1={{fb-rt|ESP}}
@@ -328,7 +328,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=40,272
 |referee=[[Mario van der Ende]] ([[Royal Dutch Football Association|Netherlands]])
 }}
-
+----
 {{football box
 |date=31 March 1993
 |team1={{fb-rt|IRL}}
@@ -352,7 +352,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=29,088
 |referee=[[Rune Pedersen (referee)|Rune Pedersen]] ([[Football Association of Norway|Norway]])
 }}
-
+----
 {{football box
 |date=14 April 1993
 |team1={{fb-rt|LTU|1988}}
@@ -378,7 +378,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=33,000
 |referee=[[Rémi Harrel]] ([[French Football Federation|France]])
 }}
-
+----
 {{football box
 |date=28 April 1993
 |team1={{fb-rt|ESP}}
@@ -414,7 +414,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=6,500
 |referee=[[Esa Palsi]] ([[Football Association of Finland|Finland]])
 }}
-
+----
 {{football box
 |date=26 May 1993
 |team1={{fb-rt|ALB|1992}}
@@ -439,7 +439,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=39,503
 |referee=[[Gerd Grabher]] ([[Austrian Football Association|Austria]])
 }}
-
+----
 {{football box
 |date=2 June 1993
 |team1={{fb-rt|LVA}}
@@ -452,7 +452,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=2,764
 |referee=[[Piotr Werner]] ([[Polish Football Association|Poland]])
 }}
-
+----
 {{football box
 |date=2 June 1993
 |team1={{fb-rt|LTU|1988}}
@@ -512,7 +512,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=8,000
 |referee=[[Loizos Loizou (referee)|Loizos Loizou]] ([[Cyprus Football Association|Cyprus]])
 }}
-
+----
 {{football box
 |date=8 September 1993
 |team1={{fb-rt|IRL}}
@@ -524,7 +524,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=33,000
 |referee=[[Rune Pedersen (referee)|Rune Pedersen]] ([[Football Association of Norway|Norway]])
 }}
-
+----
 {{football box
 |date=8 September 1993
 |team1={{fb-rt|NIR}}
@@ -561,7 +561,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=40,242
 |referee=[[Vadim Zhuk]] ([[Football Federation of Belarus|Belarus]])
 }}
-
+----
 {{football box
 |date=13 October 1993
 |team1={{fb-rt|IRL}}
@@ -587,7 +587,7 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 |attendance=10,500
 |referee=[[Ahmet Çakar]] ([[Turkish Football Federation|Turkey]])
 }}
-
+----
 {{football box
 |date=17 November 1993
 |team1={{fb-rt|ESP}}
@@ -601,85 +601,76 @@ One of the most notable topics of the group was the Republic of Ireland and Nort
 }}
 
 ==Goalscorers==
+{{Goalscorers
+|goals=93 |matches=42
 
-;7 goals
-{{div col|colwidth=20em|small=yes}}
-*{{flagicon|ESP}} [[Julio Salinas]]
-{{div col end}}
+|7 goals=
+*{{fbicon|ESP}} [[Julio Salinas]]
 
-;6 goals
-{{div col|colwidth=20em|small=yes}}
-*{{flagicon|IRL}} [[John Aldridge]]
-{{div col end}}
+|6 goals=
+*{{fbicon|IRL}} [[John Aldridge]]
 
-;4 goals
-{{div col|colwidth=20em|small=yes}}
-*{{flagicon|DEN}} [[Frank Pingel]]
-{{div col end}}
+|4 goals=
+*{{fbicon|DEN}} [[Frank Pingel]]
 
-;3 goals
-{{div col|colwidth=20em|small=yes}}
-*{{flagicon|DEN}} [[Kim Vilfort]]
-*{{flagicon|IRL}} [[Steve Staunton]]
-*{{flagicon|LVA}} [[Ainārs Linards]]
-*{{flagicon|NIR}} [[Kevin Wilson (footballer, born 1961)|Kevin Wilson]]
-*{{flagicon|ESP}} [[Txiki Begiristain]]
-*{{flagicon|ESP}} [[Fernando Hierro]]
-{{div col end}}
+|3 goals=
+*{{fbicon|DEN}} [[Kim Vilfort]]
+*{{fbicon|LVA}} [[Ainārs Linards]]
+*{{fbicon|NIR}} [[Kevin Wilson (footballer, born 1961)|Kevin Wilson]]
+*{{fbicon|IRL}} [[Steve Staunton]]
+*{{fbicon|ESP}} [[Txiki Begiristain]]
+*{{fbicon|ESP}} [[Fernando Hierro]]
 
-;2 goals
-{{div col|colwidth=20em|small=yes}}
-*{{flagicon|ALB}} [[Sokol Kushta]]
-*{{flagicon|DEN}} [[Brian Laudrup]]
-*{{flagicon|IRL}} [[Paul McGrath (footballer)|Paul McGrath]]
-*{{flagicon|IRL}} [[Niall Quinn]]
-*{{flagicon|LTU|1988}} [[Robertas Fridrikas]]
-*{{flagicon|NIR}} [[Jim Magilton]]
-*{{flagicon|NIR}} [[Jimmy Quinn (footballer, born 1959)|Jimmy Quinn]]
-*{{flagicon|NIR}} [[Gerry Taggart]]
-*{{flagicon|ESP}} [[José Mari Bakero]]
-*{{flagicon|ESP}} [[José Luis Caminero]]
-*{{flagicon|ESP}} [[Julen Guerrero]]
-*{{flagicon|ESP}} [[Míchel (footballer, born 1963)|Míchel]]
-{{div col end}}
+|2 goals=
+*{{fbicon|ALB}} [[Sokol Kushta]]
+*{{fbicon|DEN}} [[Brian Laudrup]]
+*{{fbicon|LTU|1988}} [[Robertas Fridrikas]]
+*{{fbicon|NIR}} [[Jim Magilton]]
+*{{fbicon|NIR}} [[Jimmy Quinn (footballer, born 1959)|Jimmy Quinn]]
+*{{fbicon|NIR}} [[Gerry Taggart]]
+*{{fbicon|IRL}} [[Paul McGrath (footballer)|Paul McGrath]]
+*{{fbicon|IRL}} [[Niall Quinn]]
+*{{fbicon|ESP}} [[José Mari Bakero]]
+*{{fbicon|ESP}} [[José Luis Caminero]]
+*{{fbicon|ESP}} [[Julen Guerrero]]
+*{{fbicon|ESP}} [[Míchel (footballer, born 1963)|Míchel]]
 
-;1 goal
-{{div col|colwidth=20em|small=yes}}
-*{{flagicon|ALB}} [[Edmond Abazi]]
-*{{flagicon|ALB}} [[Sulejman Demollari]]
-*{{flagicon|ALB}} [[Ilir Kepa]]
-*{{flagicon|ALB}} [[Altin Rraklli]]
-*{{flagicon|DEN}} [[John Jensen]]
-*{{flagicon|DEN}} [[Henrik Larsen]]
-*{{flagicon|DEN}} [[Peter Møller]]
-*{{flagicon|DEN}} [[Lars Olsen]]
-*{{flagicon|DEN}} [[Flemming Povlsen]]
-*{{flagicon|DEN}} [[Mark Strudal]]
-*{{flagicon|IRL}} [[Tony Cascarino]]
-*{{flagicon|IRL}} [[Alan Kernaghan]]
-*{{flagicon|IRL}} [[Alan McLoughlin]]
-*{{flagicon|IRL}} [[Kevin Sheedy (Irish footballer)|Kevin Sheedy]]
-*{{flagicon|IRL}} [[John Sheridan (footballer)|John Sheridan]]
-*{{flagicon|IRL}} [[Andy Townsend]]
-*{{flagicon|LVA}} [[Oļegs Aleksejenko]]
-*{{flagicon|LTU|1988}} [[Virginijus Baltušnikas]]
-*{{flagicon|LTU|1988}} [[Stasys Baranauskas]]
-*{{flagicon|LTU|1988}} [[Arminas Narbekovas]]
-*{{flagicon|LTU|1988}} [[Eimantas Poderis]]
-*{{flagicon|LTU|1988}} [[Viačeslavas Sukristovas]]
-*{{flagicon|LTU|1988}} [[Andrėjus Tereškinas]]
-*{{flagicon|NIR}} [[Colin Clarke (footballer, born 1962)|Colin Clarke]]
-*{{flagicon|NIR}} [[Mal Donaghy]]
-*{{flagicon|NIR}} [[Iain Dowie]]
-*{{flagicon|NIR}} [[Phil Gray (footballer)|Phil Gray]]
-*{{flagicon|NIR}} [[Alan McDonald (Northern Irish footballer)|Alan McDonald]]
-*{{flagicon|ESP}} [[Adolfo Aldana]]
-*{{flagicon|ESP}} [[Thomas Christiansen]]
-*{{flagicon|ESP}} [[Pep Guardiola]]
-*{{flagicon|ESP}} [[Cristóbal Parralo]]
-*{{flagicon|ESP}} [[Alfonso Pérez]]
-*{{flagicon|ESP}} [[Antonio Muñoz Gómez|Toni]]
-{{div col end}}
+|1 goal=
+*{{fbicon|ALB}} [[Edmond Abazi]]
+*{{fbicon|ALB}} [[Sulejman Demollari]]
+*{{fbicon|ALB}} [[Ilir Kepa]]
+*{{fbicon|ALB}} [[Altin Rraklli]]
+*{{fbicon|DEN}} [[John Jensen]]
+*{{fbicon|DEN}} [[Henrik Larsen]]
+*{{fbicon|DEN}} [[Peter Møller]]
+*{{fbicon|DEN}} [[Lars Olsen]]
+*{{fbicon|DEN}} [[Flemming Povlsen]]
+*{{fbicon|DEN}} [[Mark Strudal]]
+*{{fbicon|LVA}} [[Oļegs Aleksejenko]]
+*{{fbicon|LTU|1988}} [[Virginijus Baltušnikas]]
+*{{fbicon|LTU|1988}} [[Stasys Baranauskas]]
+*{{fbicon|LTU|1988}} [[Arminas Narbekovas]]
+*{{fbicon|LTU|1988}} [[Eimantas Poderis]]
+*{{fbicon|LTU|1988}} [[Viačeslavas Sukristovas]]
+*{{fbicon|LTU|1988}} [[Andrėjus Tereškinas]]
+*{{fbicon|NIR}} [[Colin Clarke (footballer, born 1962)|Colin Clarke]]
+*{{fbicon|NIR}} [[Mal Donaghy]]
+*{{fbicon|NIR}} [[Iain Dowie]]
+*{{fbicon|NIR}} [[Phil Gray (footballer)|Phil Gray]]
+*{{fbicon|NIR}} [[Alan McDonald (Northern Irish footballer)|Alan McDonald]]
+*{{fbicon|IRL}} [[Tony Cascarino]]
+*{{fbicon|IRL}} [[Alan Kernaghan]]
+*{{fbicon|IRL}} [[Alan McLoughlin]]
+*{{fbicon|IRL}} [[Kevin Sheedy (Irish footballer)|Kevin Sheedy]]
+*{{fbicon|IRL}} [[John Sheridan (footballer)|John Sheridan]]
+*{{fbicon|IRL}} [[Andy Townsend]]
+*{{fbicon|ESP}} [[Adolfo Aldana]]
+*{{fbicon|ESP}} [[Thomas Christiansen]]
+*{{fbicon|ESP}} [[Pep Guardiola]]
+*{{fbicon|ESP}} [[Cristóbal Parralo]]
+*{{fbicon|ESP}} [[Alfonso Pérez]]
+*{{fbicon|ESP}} [[Antonio Muñoz Gómez|Toni]]
+}}
 
 ==Notes==
 {{Reflist}}

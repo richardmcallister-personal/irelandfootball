@@ -1,5 +1,6 @@
 {{Short description|Football tournament qualification stage}}
 {{main|1990 FIFA World Cup qualification (UEFA)}}
+{{Use dmy dates|date=December 2026}}
 The '''1990 FIFA World Cup qualification UEFA Group 6''' was a [[UEFA]] qualifying group for the [[1990 FIFA World Cup]]. The group consisted of [[Hungary national football team|Hungary]], [[Malta national football team|Malta]], [[Northern Ireland national football team|Northern Ireland]], [[Spain national football team|Spain]] and the [[Republic of Ireland national football team|Republic of Ireland]].
 
 The group was won by Spain, who qualified for the 1990 FIFA World Cup. The Republic of Ireland also qualified as runners-up for their first ever World Cup Finals.<ref>[https://italia1990.com/uefa/group-6/ 1990 Qualification – UEFA Group 6], Italia1990.com</ref>
@@ -317,56 +318,48 @@ The group was won by Spain, who qualified for the 1990 FIFA World Cup. The Repub
 |referee = [[Jaap Uilenberg]] ([[Royal Dutch Football Association|Netherlands]])}}
 
 ==Goalscorers==
-There were 47 goals scored during the 20 games, an average of 2.35 goals per game.
+{{Goalscorers
+|goals=47 |matches=20
 
-;5 goals
-{{div col|colwidth=20em|small=yes}}
-*{{flag icon|ESP}} [[Manolo (footballer, born 1965)|Manolo]]
-*{{flag icon|ESP}} [[Míchel (footballer, born 1963)|Míchel]]
-{{div col end}}
+|5 goals=
+*{{fbicon|ESP}} [[Manolo (footballer, born 1965)|Manolo]]
+*{{fbicon|ESP}} [[Míchel (footballer, born 1963)|Míchel]]
 
-;3 goals
-{{div col|colwidth=20em|small=yes}}
-*{{flag icon|MLT}} [[Carmel Busuttil]]
-*{{flag icon|ESP}} [[Emilio Butragueño]]
-{{div col end}}
+|3 goals=
+*{{fbicon|MLT}} [[Carmel Busuttil]]
+*{{fbicon|ESP}} [[Emilio Butragueño]]
 
-;2 goals
-{{div col|colwidth=20em|small=yes}}
-*{{flag icon|HUN}} [[Attila Pintér (footballer, born 1966)|Attila Pintér]]
-*{{flag icon|HUN}} [[István Vincze]]
-*{{flag icon|IRL}} [[John Aldridge]]
-*{{flag icon|IRL}} [[Tony Cascarino]]
-*{{flag icon|IRL}} [[Ray Houghton]]
-*{{flag icon|NIR}} [[Colin Clarke (footballer, born 1962)|Colin Clarke]]
-{{div col end}}
+|2 goals=
+*{{fbicon|HUN}} [[Attila Pintér (footballer, born 1966)|Attila Pintér]]
+*{{fbicon|HUN}} [[István Vincze]]
+*{{fbicon|NIR}} [[Colin Clarke (footballer, born 1962)|Colin Clarke]]
+*{{fbicon|IRL}} [[John Aldridge]]
+*{{fbicon|IRL}} [[Tony Cascarino]]
+*{{fbicon|IRL}} [[Ray Houghton]]
 
-;1 goal
-{{div col|colwidth=20em|small=yes}}
-*{{flag icon|HUN}} [[Imre Boda]]
-*{{flag icon|HUN}} [[György Bognár]]
-*{{flag icon|HUN}} [[József Kiprich]]
-*{{flag icon|HUN}} [[Kálmán Kovács (footballer, born 1965)|Kálmán Kovács]]
-*{{flag icon|IRL}} [[Paul McGrath (footballer)|Paul McGrath]]
-*{{flag icon|IRL}} [[Kevin Moran (footballer)|Kevin Moran]]
-*{{flag icon|IRL}} [[Ronnie Whelan]]
-*{{flag icon|NIR}} [[Michael O'Neill (footballer)|Michael O'Neill]]
-*{{flag icon|NIR}} [[Steve Penney (footballer)|Steve Penney]]
-*{{flag icon|NIR}} [[Jimmy Quinn (Northern Ireland footballer)|Jimmy Quinn]]
-*{{flag icon|NIR}} [[Norman Whiteside]]
-*{{flag icon|ESP}} [[Genar Andrinúa]]
-*{{flag icon|ESP}} [[Txiki Begiristain]]
-*{{flag icon|ESP}} [[Fernando Gómez Colomer|Fernando]]
-*{{flag icon|ESP}} [[Juan Francisco Rodríguez Herrera|Juanito]]
-*{{flag icon|ESP}} [[Julio Salinas]]
-{{div col end}}
+|1 goal=
+*{{fbicon|HUN}} [[Imre Boda]]
+*{{fbicon|HUN}} [[György Bognár]]
+*{{fbicon|HUN}} [[József Kiprich]]
+*{{fbicon|HUN}} [[Kálmán Kovács (footballer, born 1965)|Kálmán Kovács]]
+*{{fbicon|NIR}} [[Michael O'Neill (footballer)|Michael O'Neill]]
+*{{fbicon|NIR}} [[Steve Penney (footballer)|Steve Penney]]
+*{{fbicon|NIR}} [[Jimmy Quinn (Northern Ireland footballer)|Jimmy Quinn]]
+*{{fbicon|NIR}} [[Norman Whiteside]]
+*{{fbicon|IRL}} [[Paul McGrath (footballer)|Paul McGrath]]
+*{{fbicon|IRL}} [[Kevin Moran (footballer)|Kevin Moran]]
+*{{fbicon|IRL}} [[Ronnie Whelan]]
+*{{fbicon|ESP}} [[Genar Andrinúa]]
+*{{fbicon|ESP}} [[Txiki Begiristain]]
+*{{fbicon|ESP}} [[Fernando Gómez Colomer|Fernando]]
+*{{fbicon|ESP}} [[Juan Francisco Rodríguez Herrera|Juanito]]
+*{{fbicon|ESP}} [[Julio Salinas]]
 
-;1 own goal
-{{div col|colwidth=20em|small=yes}}
-*{{flag icon|NIR}} [[Alan McDonald (Northern Ireland footballer)|Alan McDonald]] (playing against [[Spain national football team|Spain]])
-*{{flag icon|NIR}} [[Anton Rogan]] (playing against [[Spain national football team|Spain]])
-*{{flag icon|ESP}} [[Míchel (footballer, born 1963)|Míchel]] (playing against [[Republic of Ireland national football team|Ireland]])
-{{div col end}}
+|1 own goal=
+*{{fbicon|NIR}} [[Alan McDonald (Northern Ireland footballer)|Alan McDonald]] (against Spain)
+*{{fbicon|NIR}} [[Anton Rogan]] (against Spain)
+*{{fbicon|ESP}} [[Míchel (footballer, born 1963)|Míchel]] (against Ireland)
+}}
 
 ==References==
 {{reflist}}
